@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JANANI S | Portfolio</title>
+<style>
+:root{--bg:#f7f7fb;--card:#fff;--text:#171725;--muted:#66677a;--primary:#6c4df6;--primary2:#8d6cff;--line:#e7e6ef}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navbar{max-width:1150px;margin:auto;padding:16px 22px;display:flex;align-items:center;gap:25px}
+.logo{font-size:23px;font-weight:800;color:var(--primary);margin-right:auto}.logo span{color:#222}
+nav{display:flex;gap:20px}nav a{font-size:14px;font-weight:700;color:#555}nav a:hover{color:var(--primary)}
+.menu{display:none;border:0;background:none;font-size:25px}
+.hero{min-height:88vh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;max-width:1150px;margin:auto;padding:70px 22px}
+.badge{display:inline-block;padding:7px 13px;border-radius:30px;background:#eeeaff;color:var(--primary);font-size:12px;font-weight:800;letter-spacing:1px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:20px 0 12px}h1 span{color:var(--primary)}
+.hero h2{font-size:28px;margin-bottom:18px}.hero p{color:var(--muted);max-width:650px;font-size:17px}
+.buttons{display:flex;gap:13px;margin-top:28px;flex-wrap:wrap}.btn{padding:12px 20px;border-radius:12px;font-weight:800;border:1px solid var(--line);display:inline-block}.primary{background:var(--primary);color:white;border-color:var(--primary)}.secondary{background:white}
+.profile{background:linear-gradient(145deg,var(--primary),var(--primary2));border-radius:35px;padding:55px 25px;text-align:center;color:white;box-shadow:0 25px 60px #6c4df633}
+.initials{width:180px;height:180px;border-radius:50%;margin:auto;display:grid;place-items:center;background:#ffffff22;border:2px solid #ffffff55;font-size:58px;font-weight:900}
+.profile h3{font-size:24px;margin-top:22px}.profile p{color:#eee;margin-top:5px}
+section{padding:90px 22px}.wrap{max-width:1150px;margin:auto}.section-title{margin-bottom:35px}.section-title small{color:var(--primary);font-weight:900;letter-spacing:2px;text-transform:uppercase}.section-title h2{font-size:42px;margin-top:5px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px}.about p{color:var(--muted);margin-bottom:15px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}.row{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.row span{color:var(--muted);text-align:right}
+.alt{background:#eeedfa}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #2221}
+.icon{width:48px;height:48px;border-radius:13px;background:#eeeaff;color:var(--primary);display:grid;place-items:center;font-weight:900;margin-bottom:15px}.card h3{margin-bottom:7px}.card p{color:var(--muted);font-size:14px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:22px}.project{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}.number{font-size:14px;color:var(--primary);font-weight:900}.project h3{font-size:24px;margin:8px 0 12px}.project p{color:var(--muted);font-size:14px;margin:8px 0}.tag{display:inline-block;background:#eeeaff;color:var(--primary);padding:5px 10px;border-radius:20px;font-size:11px;font-weight:800;margin:10px 5px 0 0}
+.timeline{display:grid;gap:18px;max-width:850px}.time{display:flex;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.circle{min-width:45px;height:45px;border-radius:50%;background:var(--primary);color:white;display:grid;place-items:center;font-weight:800}.time p{color:var(--muted);font-size:14px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}.contact-box p{color:var(--muted);margin:8px 0 20px}.contact-link{display:block;color:var(--primary);font-weight:800;margin:12px 0}
+footer{text-align:center;padding:28px;background:#171725;color:#bbb;font-size:13px}
+#top{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border:0;border-radius:50%;background:var(--primary);color:white;cursor:pointer;font-size:18px;display:none}
+@media(max-width:850px){nav{display:none}.menu{display:block}.hero,.about,.contact,.projects{grid-template-columns:1fr}.hero{padding-top:55px}.grid{grid-template-columns:repeat(2,1fr)}.profile{max-width:430px;margin:auto}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.section-title h2{font-size:34px}.hero{min-height:auto}.row{flex-direction:column;gap:3px}.row span{text-align:left}}
+</style>
+</head>
+<body>
+<header>
+<div class="navbar">
+<a class="logo" href="#home">JANANI <span>S.</span></a>
+<button class="menu" onclick="toggleMenu()">☰</button>
+<nav id="nav">
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div>
+<span class="badge">B.TECH INFORMATION TECHNOLOGY • II YEAR</span>
+<h1>Hello, I'm <span>JANANI S</span></h1>
+<h2>Future Software Engineer</h2>
+<p>I am an enthusiastic Information Technology student passionate about software development, web technologies, programming and emerging technology. I enjoy learning, building practical projects and improving my technical skills.</p>
+<div class="buttons"><a class="btn primary" href="#projects">View Projects</a><a class="btn secondary" href="#contact">Contact Me</a></div>
+</div>
+<div class="profile"><div class="initials">JS</div><h3>JANANI S</h3><p>Software Engineering Enthusiast</p><p>Learn • Build • Improve • Grow</p></div>
+</section>
+
+<section id="about"><div class="wrap">
+<div class="section-title"><small>Get to know me</small><h2>About Me</h2></div>
+<div class="about"><div>
+<p>I am a II Year B.Tech Information Technology student at Sir Isaac Newton College of Engineering and Technology. I am developing my skills in programming, web development, databases and software engineering.</p>
+<p>My career goal is to become a skilled Software Engineer. I believe in continuous learning, practical project development, creativity and teamwork.</p>
+</div>
+<div class="info">
+<div class="row"><b>Education</b><span>B.Tech Information Technology – II Year</span></div>
+<div class="row"><b>Register No.</b><span>821725205023</span></div>
+<div class="row"><b>College</b><span>Sir Isaac Newton College of Engineering and Technology</span></div>
+<div class="row"><b>Career Goal</b><span>Software Engineer</span></div>
+</div></div>
+</div></section>
+
+<section class="alt" id="skills"><div class="wrap">
+<div class="section-title"><small>What I know</small><h2>My Skills</h2></div>
+<div class="grid">
+<div class="card"><div class="icon">C</div><h3>C / C++</h3><p>Programming fundamentals and problem solving.</p></div>
+<div class="card"><div class="icon">J</div><h3>Java</h3><p>Object-oriented programming and application concepts.</p></div>
+<div class="card"><div class="icon">Py</div><h3>Python</h3><p>Programming, automation and AI fundamentals.</p></div>
+<div class="card"><div class="icon">&lt;/&gt;</div><h3>HTML / CSS / JS</h3><p>Responsive and interactive web development.</p></div>
+<div class="card"><div class="icon">DB</div><h3>MySQL</h3><p>Database concepts, queries and data handling.</p></div>
+<div class="card"><div class="icon">Git</div><h3>Git & GitHub</h3><p>Version control and project collaboration.</p></div>
+<div class="card"><div class="icon">UI</div><h3>UI/UX</h3><p>Clean layouts and user-friendly design.</p></div>
+<div class="card"><div class="icon">★</div><h3>Soft Skills</h3><p>Communication, teamwork, creativity and adaptability.</p></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-title"><small>What I have built</small><h2>Projects</h2></div>
+<div class="projects">
+<div class="project"><div class="number">PROJECT 01</div><h3>AI-Based Attendance Management System</h3><p><b>Problem:</b> Manual attendance can be time-consuming and may cause errors.</p><p><b>Technology:</b> Python, Artificial Intelligence, Computer Vision and Database.</p><p><b>Outcome:</b> A smart project concept designed to automate attendance recording and improve efficiency.</p><span class="tag">AI</span><span class="tag">Python</span><span class="tag">Computer Vision</span></div>
+<div class="project"><div class="number">PROJECT 02</div><h3>Cyber Security Awareness Website</h3><p><b>Problem:</b> Users need simple guidance to identify phishing, fake links and unsafe online activity.</p><p><b>Technology:</b> HTML, CSS, JavaScript and AI-assisted content.</p><p><b>Outcome:</b> An awareness project promoting safe browsing, strong passwords and responsible online behaviour.</p><span class="tag">Cyber Security</span><span class="tag">HTML</span><span class="tag">JavaScript</span></div>
+</div></div></section>
+
+<section class="alt" id="achievements"><div class="wrap">
+<div class="section-title"><small>My journey</small><h2>Achievements</h2></div>
+<div class="timeline">
+<div class="time"><div class="circle">01</div><div><h3>Technical Activities</h3><p>Participated in skill-development and technology-focused academic activities.</p></div></div>
+<div class="time"><div class="circle">02</div><div><h3>Project Development</h3><p>Worked on practical projects involving programming, AI and cyber security concepts.</p></div></div>
+<div class="time"><div class="circle">03</div><div><h3>Continuous Learning</h3><p>Explored online courses, technical resources and hands-on development tools.</p></div></div>
+</div></div></section>
+
+<section id="certifications"><div class="wrap">
+<div class="section-title"><small>Learning journey</small><h2>Certifications</h2></div>
+<div class="grid">
+<div class="card"><div class="icon">01</div><h3>Software Project Management</h3><p>NPTEL / Online Learning</p></div>
+<div class="card"><div class="icon">02</div><h3>Technical Skill Development</h3><p>Skill Development Activities</p></div>
+<div class="card"><div class="icon">03</div><h3>Web / AI Learning</h3><p>Online Learning & Practice</p></div>
+</div></div></section>
+
+<section class="alt" id="contact"><div class="wrap">
+<div class="section-title"><small>Let's connect</small><h2>Contact Me</h2></div>
+<div class="contact">
+<div><h3>Let's build something useful.</h3><p>For internships, projects, technical collaboration or professional networking, feel free to connect through email.</p></div>
+<div class="contact-box"><b>Email</b><a class="contact-link" href="mailto:JANANI023IT@SINCET.AC.IN">JANANI023IT@SINCET.AC.IN</a><b>GitHub</b><span class="contact-link">Coming Soon</span><b>LinkedIn</b><span class="contact-link">Coming Soon</span></div>
+</div></div></section>
+</main>
+<footer>© <span id="year"></span> JANANI S • B.Tech Information Technology • II Year</footer>
+<button id="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+function toggleMenu(){document.getElementById('nav').classList.toggle('show')}
+const topBtn=document.getElementById('top');window.addEventListener('scroll',()=>topBtn.style.display=scrollY>400?'block':'none');
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('show')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+<style>
+@media(max-width:850px){nav.show{display:flex;position:absolute;top:68px;left:20px;right:20px;background:white;padding:18px;border:1px solid var(--line);border-radius:15px;box-shadow:0 15px 35px #2222;flex-direction:column}}
+</style>
+</body>
+</html>
